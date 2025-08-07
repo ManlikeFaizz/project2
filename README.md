@@ -1,1 +1,1 @@
-This project is created by a Sigma student
+This project is created by a Sigma student.
